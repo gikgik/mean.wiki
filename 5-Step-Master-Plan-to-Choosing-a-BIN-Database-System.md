@@ -2,7 +2,7 @@ Millions of merchant account holders are planning their financial future with th
 
 Step 1 - Assess Your Needs
 
-Nowadays, there's nothing more powerful than using a BIN checker system to stop fraudulent transaction from hurting your bottom line.  A BIN database can contain all types of BIN numbers from a prepaid card BIN number to Visa, MasterCard and American Express subtypes.  
+Nowadays, there's nothing more powerful than using a BIN checker system to stop fraudulent transaction from hurting your bottom line.  A [BIN database](http://www.buybindatabase.com) can contain all types of BIN numbers from a prepaid card BIN number to Visa, MasterCard and American Express subtypes.  
 
 Give careful consideration to the types of transactions you will be processing in order to determine what kinds of features you need in a BINbase.  Think about the type of license you need and what your budget can allow for.  This is a service you can't afford to miss out on, so spend some time determining how the BIN lookup system can benefit you best.
 
